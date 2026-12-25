@@ -1,5 +1,9 @@
 [简体中文](README.md) | **English**
 
+## SBOM · Period-to-period exception review
+
+On `/operations.html`, evaluate a batch, pin it, edit the current inputs and evaluate again. Compare by case-insensitive ID and export filtered metric changes as CSV. A missing row is not a resolution. Authenticated POST `/api/operations-review/movement` takes two evaluation inputs (baseline, current), re-evaluates both under the installed rules and never writes business data. Combined limit: 256 KiB, subject to parser limits. Baselines are held only in page memory.
+
 ## 2026-10-23 update: Vulnerable dependency impact paths
 
 Traces vulnerable components reachable from declared application roots through dependency edges, retaining evidence paths and separating unreachable and unknown advisories without fetching packages.
